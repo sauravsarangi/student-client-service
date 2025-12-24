@@ -1,0 +1,5 @@
+server:
+  port: 8095
+
+student-service:
+  base-url: http://localhost:8096
